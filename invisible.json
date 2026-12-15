@@ -1,6 +1,6 @@
 {
   "name": "joshcheng · Emby图标库",
-  "description": "自用 Emby 服务器图标，透明 PNG + 海报裁切。按名称 A-Z 排列，变体名加编号。播放器（SenPlayer/EPlayerX 等）直接填本 JSON 地址即可。",
+  "description": "自用 Emby 服务器图标，PNG 与动态 GIF，512x512。按名称 A-Z 排列，变体名加编号。播放器（SenPlayer/EPlayerX 等）直接填本 JSON 地址即可。",
   "icons": [
     {
       "name": "115网盘",
@@ -21,6 +21,22 @@
     {
       "name": "EmbyPulse",
       "url": "https://raw.githubusercontent.com/joshcheng820222/emby-icons/refs/heads/master/icon/invisible/embypulse.png"
+    },
+    {
+      "name": "JoshCine",
+      "url": "https://raw.githubusercontent.com/joshcheng820222/emby-icons/refs/heads/master/icon/invisible/joshcine.png"
+    },
+    {
+      "name": "JoshCine动态",
+      "url": "https://raw.githubusercontent.com/joshcheng820222/emby-icons/refs/heads/master/icon/invisible/joshcine.gif"
+    },
+    {
+      "name": "JoshCine动态浅色",
+      "url": "https://raw.githubusercontent.com/joshcheng820222/emby-icons/refs/heads/master/icon/invisible/joshcine-light.gif"
+    },
+    {
+      "name": "JoshCine浅色",
+      "url": "https://raw.githubusercontent.com/joshcheng820222/emby-icons/refs/heads/master/icon/invisible/joshcine-light.png"
     },
     {
       "name": "MoviePilot",
